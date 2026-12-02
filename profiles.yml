@@ -1,0 +1,6 @@
+aoc:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: './aoc_2026.duckdb'

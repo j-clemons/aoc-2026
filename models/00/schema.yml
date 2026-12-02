@@ -1,0 +1,11 @@
+unit_tests:
+  - name: 00_unit_test
+    model: 00
+    given:
+      - input: ref('_00')
+        format: csv
+        fixture: _00
+    expect:
+      format: dict
+      rows:
+        - {val: 1}

@@ -1,0 +1,68 @@
+unit_tests:
+  - name: 02_unit_test_a
+    model: 02
+    given:
+      - input: ref('_02')
+        format: dict
+        rows:
+          - {program: 'roygbv'}
+    expect:
+      format: dict
+      rows:
+        - {val: 11}
+  - name: 02_unit_test_b
+    model: 02
+    given:
+      - input: ref('_02')
+        format: dict
+        rows:
+          - {program: 'vbgyor'}
+    expect:
+      format: dict
+      rows:
+        - {val: 30}
+  - name: 02_unit_test_c
+    model: 02
+    given:
+      - input: ref('_02')
+        format: dict
+        rows:
+          - {program: 'vvvvvv'}
+    expect:
+      format: dict
+      rows:
+        - {val: 35}
+
+  - name: 02a_unit_test_a
+    model: 02a
+    given:
+      - input: ref('_02')
+        format: dict
+        rows:
+          - {program: 'vrvbvg'}
+    expect:
+      format: dict
+      rows:
+        - {val: 33}
+  - name: 02a_unit_test_b
+    model: 02a
+    given:
+      - input: ref('_02')
+        format: dict
+        rows:
+          - {program: 'groovyyoyo'}
+    expect:
+      format: dict
+      rows:
+        - {val: 55}
+  - name: 02a_unit_test_c
+    model: 02a
+    given:
+      - input: ref('_02')
+        format: dict
+        rows:
+          - {program: 'roygbvroygbvroygbv'}
+    expect:
+      format: dict
+      rows:
+        - {val: 103}

@@ -1,0 +1,55 @@
+unit_tests:
+  - name: 03a_unit_test
+    model: 03
+    given:
+      - input: ref('_03')
+        format: csv
+        fixture: _03a
+    expect:
+      format: dict
+      rows:
+        - {val: 5}
+
+  - name: 03b_unit_test
+    model: 03
+    given:
+      - input: ref('_03')
+        format: csv
+        fixture: _03b
+    expect:
+      format: dict
+      rows:
+        - {val: 30}
+
+  - name: 03a_unit_test_a
+    model: 03a
+    given:
+      - input: ref('_03')
+        format: csv
+        fixture: _03c
+    expect:
+      format: dict
+      rows:
+        - {val: 5}
+
+  - name: 03b_unit_test_a
+    model: 03a
+    given:
+      - input: ref('_03')
+        format: csv
+        fixture: _03e
+    expect:
+      format: dict
+      rows:
+        - {val: 196}
+
+  - name: 03d_unit_test_a
+    model: 03a
+    given:
+      - input: ref('_03')
+        format: csv
+        fixture: _03d
+    expect:
+      format: dict
+      rows:
+        - {val: 6}

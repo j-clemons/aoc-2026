@@ -1,0 +1,22 @@
+unit_tests:
+  - name: 05_unit_test
+    model: 05
+    given:
+      - input: ref('_05')
+        format: csv
+        fixture: _05
+    expect:
+      format: dict
+      rows:
+        - {val: 4268}
+
+  - name: 05a_unit_test
+    model: 05a
+    given:
+      - input: ref('_05')
+        format: csv
+        fixture: _05
+    expect:
+      format: dict
+      rows:
+        - {val: 35332647}
